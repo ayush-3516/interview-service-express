@@ -1,0 +1,17 @@
+node_modules
+npm-debug.log
+.env*
+.git
+.gitignore
+README.md
+logs
+*.log
+.vscode
+.idea
+coverage
+.nyc_output
+*.test.js
+__tests__
+test
+tests
+docs
